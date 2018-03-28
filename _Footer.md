@@ -1,0 +1,1 @@
+[<< Volver al Índice de Preguntas Frecuentes](https://github.com/111milprogramadores/Instrumentacion/wiki)
