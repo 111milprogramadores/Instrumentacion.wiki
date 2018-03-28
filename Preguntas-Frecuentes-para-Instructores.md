@@ -14,7 +14,7 @@ Los repositorios que contienen toda la información relacionada con el programa 
 
 No está definida todavía la fecha para la continuidad del programa.
 
-5. **Cómo instructores ¿Cómo podemos acceder a más formación? **
+5. **Cómo instructores ¿Cómo podemos acceder a más formación?**
 
 Se han definido varias actividades para la formación de los instructores.
 * Cursos de Enfoque
