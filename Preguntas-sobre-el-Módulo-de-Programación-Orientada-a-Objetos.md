@@ -16,15 +16,15 @@ Hay numerosas razones por las cuales se eligió JAVA como lenguaje de programaci
 
 Acá resumimos algunas:
  
-* Es Orientado a Objetos: lo que simplifica tu código y evita la necesidad de copiar y pegar muchas veces un mismo procedimiento.
-* Es Flexible: lo que permite incorporar cambios y hacer modificaciones y extensiones a tu código sin alterar el código inicial.
-* Es Multiplataforma: Java permite que una misma aplicación escrita una sola vez te funcione en todos los entornos.
-* Es Gratis!  Para desarrollar en Java no necesitas comprar licencias de ningún tipo, es completamente gratuito. Basta con que vayas a la página de descarga y lo descargues y utilices sin problemas.
-* Es Abierto: La mayoría de las librerías nativas de Java tienen su código fuente abierto y disponible para los desarrolladores
-* Es Expandible y tiene muchas librerías disponibles: al tener el código fuente disponible puedes entonces expandirlo o acoplarlo (en caso de ser necesario) a tu aplicación. Te sorprenderá la cantidad de librerías que los programadores independientes han puesto a la disposición de la comunidad utilizando esta ventaja que ofrece Java.
-* Es muy Potente:  puedes desarrollar prácticamente cualquier aplicación de cualquier tamaño y para cualquier fin con Java. Existen diversos frameworks que te ayudan a simplificar aún más el trabajo y potenciar tus aplicaciones como NetBeans, Hibernate, Spring, Struts, JSF, entre otros..
-* Es Seguro: ¿Has escuchado alguna vez que alguien haya aprovechado un fallo en Java para realizar un ataque a un sistema informático? Yo tampoco.
-* Soporte y Documentación: Java cuenta con varias comunidades dedicadas a otorgar soporte cuando lo necesites, algunas están divididas por países, idiomas, etc. Asimismo, la documentación que Oracle pone a nuestra disposición sobre cada una de las clases, métodos y componentes del lenguaje es bastante útil y muy completa.
+* **Es Orientado a Objetos** lo que simplifica tu código y evita la necesidad de copiar y pegar muchas veces un mismo procedimiento.
+* **Es Flexible** lo que permite incorporar cambios y hacer modificaciones y extensiones a tu código sin alterar el código inicial.
+* **Es Multiplataforma** Java permite que una misma aplicación escrita una sola vez te funcione en todos los entornos.
+* **Es Gratis!** Para desarrollar en Java no necesitas comprar licencias de ningún tipo, es completamente gratuito. Basta con que vayas a la página de descarga y lo descargues y utilices sin problemas.
+* **Es Abierto** La mayoría de las librerías nativas de Java tienen su código fuente abierto y disponible para los desarrolladores
+* **Es Expandible y tiene muchas librerías disponibles** al tener el código fuente disponible puedes entonces expandirlo o acoplarlo (en caso de ser necesario) a tu aplicación. Te sorprenderá la cantidad de librerías que los programadores independientes han puesto a la disposición de la comunidad utilizando esta ventaja que ofrece Java.
+* **Es muy Potente** puedes desarrollar prácticamente cualquier aplicación de cualquier tamaño y para cualquier fin con Java. Existen diversos frameworks que te ayudan a simplificar aún más el trabajo y potenciar tus aplicaciones como NetBeans, Hibernate, Spring, Struts, JSF, entre otros..
+* **Es Seguro** ¿Has escuchado alguna vez que alguien haya aprovechado un fallo en Java para realizar un ataque a un sistema informático? Yo tampoco.
+* **Soporte y Documentación** Java cuenta con varias comunidades dedicadas a otorgar soporte cuando lo necesites, algunas están divididas por países, idiomas, etc. Asimismo, la documentación que Oracle pone a nuestra disposición sobre cada una de las clases, métodos y componentes del lenguaje es bastante útil y muy completa.
 
 Adicionalmente compartimos un artículo que presenta una investigación que revela que JAVA sigue siendo el lenguaje de programación más elegido en el mundo.
 
