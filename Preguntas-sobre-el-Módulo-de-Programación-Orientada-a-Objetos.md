@@ -53,3 +53,7 @@ Todos los proyectos de código para NetBeans están disponibles en el repositori
 10. **¿Dónde puedo encontrar los instructivos del módulo de POO?**
 
 Todos los instructivos están disponibles en el repositorio de GitHub de 111mil Programadores en la siguiente ubicación: [https://github.com/111milprogramadores](https://github.com/111milprogramadores). Cada repositorio de instructivos se identifica con el prefijo del nombre del módulo (como por ejemplo “poo” para Programación Orientada a Objetos) y el sufijo “instructivos”.
+
+11. **¿Con qué profundidad debo cubrir el manejo de excepciones en Java?**
+
+El manejo de excepciones debe ser tratado en forma introductoria, haciendo referencia a su significado y tipos de excepciones en conjunto con el uso de los bloques `try-catch` y la sentencia `throws` en la firma de los métodos. La definición de nuevas excepciones escapa al enfoque del programa.
